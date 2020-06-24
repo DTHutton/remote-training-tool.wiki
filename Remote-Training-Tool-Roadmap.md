@@ -7,7 +7,7 @@ These releases will include the following:
 * Max of 1 new feature
 * Bug Fixes
 
-## Even numbered releases (i.e. x.2, x.4)
+## Even numbered releases (i.e. x.2, x.4, etc)
 These releases will include the following:
 * Max of 3 enhancements for existing features
 * Bug fixes

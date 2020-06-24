@@ -1,8 +1,3 @@
-# About
-
-Training timer is a simple tool to help visualize return times for facilitating a remote training class.
-
-
 # Using the Tool
 
 There are currently two options for using the timer tool.
